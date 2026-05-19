@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "p10-http-client (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "p10-http-client (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

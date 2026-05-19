@@ -1,0 +1,1 @@
+C:\Users\yaros\p10-http-client\p10-http-client\p10-http-client\p10-http-client.csproj;x64

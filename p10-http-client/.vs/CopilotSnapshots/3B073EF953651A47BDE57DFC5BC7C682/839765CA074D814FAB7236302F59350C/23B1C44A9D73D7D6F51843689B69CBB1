@@ -1,0 +1,23 @@
+﻿using Microsoft.UI.Xaml;
+using Microsoft.UI.Xaml.Controls;
+using p10_http_client.ViewModels;
+
+namespace p10_http_client.Views
+{
+    public sealed partial class AddWorkoutPage : Page
+    {
+        public MainViewModel VM => App.ViewModel;
+
+        public AddWorkoutPage()
+        {
+            this.InitializeComponent();
+            DataContext = VM;
+        }
+
+        private async void Save_Click(object sender, RoutedEventArgs e)
+        {
+            await VM.AddWorkoutAsync();
+            MainWindow.Instance?.RootFrameControl?.Navigate(typeof(WorkoutsPage));
+        }
+    }
+}
